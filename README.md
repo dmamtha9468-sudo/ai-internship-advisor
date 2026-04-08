@@ -1,3 +1,5 @@
+Live Demo: https://ai-internship-advisor-pxfgwuxgj89un2yivgx5qd.streamlit.app/
+
 # 🚀 AI Internship Advisor  
 ### Smart Career Guidance Powered by AI
 
@@ -83,6 +85,11 @@ It acts as a **career assistant**, not just a recommendation tool.
    - Skill gaps  
    - Learning roadmap  
 6. Generates downloadable report  
+
+SCREENSHOTS:
+<img width="1054" height="651" alt="image" src="https://github.com/user-attachments/assets/87aafefc-897c-4846-b597-b52618324a52" />
+<img width="1131" height="708" alt="image" src="https://github.com/user-attachments/assets/70903331-0dde-4786-a170-f9f1bb4ab103" />
+<img width="1046" height="163" alt="image" src="https://github.com/user-attachments/assets/dee1bd00-55f9-4ea3-8ecb-bd9ecaff72d3" />
 
 ---
 
